@@ -1,4 +1,4 @@
 {
-  "description": "laughing goggles",
-  "kind": "task_summary"
+  "description": "Summarize HTTP traffic from a local request export.",
+  "kind": "access_digest"
 }

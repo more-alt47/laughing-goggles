@@ -1,10 +1,14 @@
 [
   {
-    "done": false,
-    "title": "Review draft"
+    "method": "GET",
+    "status": 200
   },
   {
-    "done": true,
-    "title": "Prepare outline"
+    "method": "POST",
+    "status": 201
+  },
+  {
+    "method": "GET",
+    "status": 404
   }
 ]
